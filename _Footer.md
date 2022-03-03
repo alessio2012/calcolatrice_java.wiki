@@ -1,0 +1,6 @@
+
+    Si prevede che l'espressione di calcolo sia composta direttamente dall'utente.
+    Si prevede che l'espressione sia disposta in linea.
+    Si prevede che la calcolatrice abbia la possibilità di eseguire le seguenti operazioni: Addizione, Sottrazione, Moltiplicazione, Divisione, Operazioni goniometriche elementari, elevazione a potenza [ quadrata ], elevazione a potenza [ cubo ], elevazione a potenza a scelta dell'utente, elevazione a potenza con esponente negativo
+
+Il software sviluppato, permette la risoluzione di semplici operazioni algebrico/matematiche, di seguito una piccola guida sull'utilizzo durante la sua esecuzione. Per risolvere una semplicissima operazione matematica, basta comporre l'espressione con i pulsanti predisposti nell'interfaccia e, una volta composta, basta premere il pulsante di uguaglianza e visualizzare il risultato sull'etichetta di output. La calcolatrice è in grado di risolvere anche espressioni multiple e/o composte, come: 2+(2^2), 2*(2+1)-(2+5) oppure 2+3+2-4.
